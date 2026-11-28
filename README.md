@@ -1,79 +1,73 @@
-# 🌐 GDG RVCE — Official Community Website
+# GDG RVCE — Official Community Website
 
 [![Interface Unlocked](https://img.shields.io/badge/Interface%20Unlocked-UI%20Design%20Challenge-4285F4?style=for-the-badge&logo=google)](https://gdg.community.dev/gdg-on-campus-rv-college-of-engineering-bengaluru-india/)
+[![Deployment Status](https://img.shields.io/badge/Deployment-Live%20on%20Vercel-34A853?style=for-the-badge&logo=vercel)](https://gdg-rvce-website-gold.vercel.app/)
 [![React 19](https://img.shields.io/badge/React-19.2-61DAFB?style=for-the-badge&logo=react)](https://react.dev)
 [![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org)
 
-> Submission for the **Interface Unlocked – UI Design Challenge**  
-> **Chapter:** Google Developer Groups on Campus · RV College of Engineering, Bengaluru  
-> **Live Deployed Website:** *[Deploy link instructions below or see deployed preview]*  
-> **Repository:** [https://github.com/rasam729/GDG-RVCE-Website](https://github.com/rasam729/GDG-RVCE-Website)  
-> **Design Note:** See [`DESIGN_NOTE.md`](./DESIGN_NOTE.md) for full design rationale and brand compliance.
+Official submission for the **Interface Unlocked – UI Design Challenge**, representing the digital identity for **Google Developer Groups on Campus · RV College of Engineering (GDG RVCE)**, Bengaluru.
+
+- **Live Deployed Website:** [https://gdg-rvce-website-gold.vercel.app/](https://gdg-rvce-website-gold.vercel.app/)
+- **GitHub Repository:** [https://github.com/rasam729/GDG-RVCE-Website](https://github.com/rasam729/GDG-RVCE-Website)
+- **Official Design Note:** [`DESIGN_NOTE.md`](./DESIGN_NOTE.md) (Comprehensive design rationale, typography, and brand guideline adherence)
 
 ---
 
-## 📱 Three Key Pages Designed
+## Key Highlights & Interactive Features
 
-### 1. 🏠 Home Page (`/`)
-- **Hero & First Impression:** Layered Google-colored wordmark with interactive hover physics, radar status badge, and quick stats.
-- **Dino Autopilot Runner:** Signature canvas mini-game running the iconic Chrome Dino with auto-jump obstacle avoidance.
-- **Featured Event:** Spotlight card with live countdown timer and direct chapter RSVP.
-- **Our Domains:** Bento-grid breakdown of ML, Open-Source, CP, Research, Cloud, and Cybersecurity.
-- **Recaps & Community Links:** Visual archive of recent club milestones, photo moments, and quick social links.
+### 1. Google Dinosaur Autopilot Runner
+An homage to the iconic Google Chrome offline runner built directly in custom HTML5 Canvas:
+- **Autopilot AI Engine:** Real-time distance and obstacle detection causing the dinosaur to calculate jump velocity and duck timing autonomously.
+- **High-DPI Retina Rendering:** Dynamically samples `devicePixelRatio` to render crisp pixel-art sprites across all mobile and 4K displays.
+- **Motion Accessibility:** Automatically pauses simulation under `prefers-reduced-motion: reduce`.
 
-### 2. 📅 Events Page (`/events`)
-- **Search & Category Filters:** Live fuzzy search across titles, tags, and blurbs; filter pills by topic (Workshop, Tech Talk, Showcase, Open Source) and status (Upcoming vs Past).
-- **Interactive Event Detail Modal:** Accessible modal view with complete schedule, venue/online details, countdown, and registration links.
-- **Zero-State Fallback:** Friendly empty-state UI with one-click filter reset.
+### 2. Calibrated Google Color System (OKLCH)
+Built strictly around the official four Google brand colours, mathematically defined in perceptual OKLCH color space for optical uniformity and WCAG AA contrast compliance across both Light and Dark themes:
+- **Google Blue:** `oklch(0.60 0.19 259)` (`#4285F4`) — Primary actions, focus rings, brand anchors.
+- **Google Red:** `oklch(0.60 0.21 27)` (`#EA4335`) — Event badges, category accents.
+- **Google Yellow:** `oklch(0.83 0.17 85)` (`#FBBC04`) — Warm glows, highlight metrics.
+- **Google Green:** `oklch(0.62 0.15 150)` (`#34A853`) — Active status indicators, live timers.
 
-### 3. 👥 Team Page (`/team`)
-- **Organizers & Leads Breakdown:** Interactive category tabs to filter across leadership and technical leads.
-- **Profile Cards:** Interactive cards featuring profile pictures, role tags, bios, and direct GitHub/LinkedIn channels.
-- **Google Color Rotation:** Harmonious distribution of brand colors across all member cards.
-
----
-
-## 🎨 GDG Brand Compliance & Quality Checklist
-
-- [x] **Four Google Colours:** Strict use of Google Blue (`#4285F4`), Red (`#EA4335`), Yellow (`#FBBC04`), and Green (`#34A853`) in `oklch` color tokens with AAA/AA contrast.
-- [x] **Official GDG Logo:** Embedded geometric GDG logo emblem with ample breathing room.
-- [x] **Community Tone:** Friendly, open, developer-focused; explicit disclaimer included: *"A community site, not an official Google product."*
-- [x] **Sample Mock Data:** Zero personal phone numbers or private data exposed; all speaker/team bios use placeholder avatars and mock copy.
-- [x] **Zero Tracking:** Strictly privacy-respecting (no third-party tracking scripts, cookies, or analytics).
-- [x] **Mobile-Responsive:** Optimized for all screen sizes from 320px mobile phones to widescreen monitors.
-- [x] **Dark / Light Mode:** Persistent theme toggle with seamless background and typography contrast transition.
-- [x] **Accessible:** ARIA timer attributes, skip-to-content anchor, visible focus rings, and `prefers-reduced-motion` support.
+### 3. Tactile Micro-Interactions & Physics
+- **Spring Physics (`btn-pop` & `card-rise`):** Tactile cubic-bezier transitions for buttons and cards with colored ambient glow shadows.
+- **Hero Typography:** Layered multi-colored wordmark with individual letter hover physics and depth drop-shadows.
+- **Persistent Theme Switcher:** Instant, flash-free toggling between neutral clean light mode and deep OLED dark mode.
 
 ---
 
-## 🚀 How to Deploy in 2 Minutes (Live Website Link)
+## Three Core Pages Architecture
 
-You can deploy this repository to **Vercel** or **Cloudflare Pages** or **Netlify** with zero configuration:
+### Home (`/`)
+- **Hero & First Impression:** High-energy introduction with live status ping, layered wordmark, quick community stats, and primary calls to action.
+- **Chrome Dino Canvas:** Embedded autonomous mini-game running above the fold.
+- **Featured Upcoming Event:** Spotlight card with a live countdown timer and direct RSVP path.
+- **Domains Bento Grid:** Structured overview of the 6 technical verticals: Machine Learning, Open-Source, CP, Research, Cloud, and Cybersecurity.
+- **Recaps & Community Links:** Photo archive of past milestones and direct links to Chapter page, LinkedIn, Instagram, and Email.
 
-### Option A: Deploy to Vercel (Recommended & Easiest)
-1. Go to [https://vercel.com/new](https://vercel.com/new) and log in with your GitHub account.
-2. Select **Import Git Repository** and choose `rasam729/GDG-RVCE-Website`.
-3. Framework Preset: **Vite** or **Other** (Vercel automatically detects the project).
-4. Click **Deploy**.
-5. Your live URL will be ready in under 60 seconds (e.g. `https://gdg-rvce-website.vercel.app`)!
+### Events (`/events`)
+- **Search & Multi-Filter Suite:** Real-time search across titles, summaries, and tags; filter pills by domain (Workshop, Tech Talk, Showcase, Open Source) and status (All, Upcoming, Past).
+- **Interactive Event Detail Modal:** Dialog displaying comprehensive event details, timing, venue, map/mode tag, and RSVP link.
+- **Zero-State Fallback:** Clean empty state with a single-click reset button.
 
-### Option B: Deploy to Cloudflare Pages
-1. Go to the [Cloudflare Dashboard](https://dash.cloudflare.com/) > **Workers & Pages** > **Create application** > **Pages** > **Connect to Git**.
-2. Select `rasam729/GDG-RVCE-Website`.
-3. Build command: `npm run build`
-4. Output directory: `.output/public` or `dist`
-5. Click **Save and Deploy**.
-
-### Option C: Deploy to Netlify
-1. Go to [https://app.netlify.com/start](https://app.netlify.com/start) and connect GitHub.
-2. Pick `rasam729/GDG-RVCE-Website`.
-3. Build command: `npm run build`
-4. Click **Deploy Site**.
+### Team (`/team`)
+- **Role Categorization:** Filterable tabs between Organizers and Technical Leads.
+- **Profile Cards:** Interactive cards featuring profile images, official roles, bios, and direct GitHub and LinkedIn links.
+- **Dynamic Color Accents:** Algorithmic Google color assignment for avatar rings and card accents.
 
 ---
 
-## 💻 Local Development Setup
+## Brand Compliance & Quality Standards
+
+- **Brand Guidelines:** Strictly follows the official GDG brand specifications. Features the official geometric logo placeholder with generous spacing.
+- **Community Disclaimer:** Explicitly stated as a community site: *"A community site, not an official Google product."*
+- **Privacy & Ground Rules:** Contains sample mock data only; zero personal contact details exposed; zero tracking cookies or analytics.
+- **Mobile-First Responsiveness:** Thoroughly tested and responsive from 320px phone screens up to large monitors.
+- **Accessibility:** Semantic HTML5 landmarks, visible focus rings, ARIA roles, and skip-to-content navigation.
+
+---
+
+## Local Development
 
 ```bash
 # 1. Clone the repository
@@ -85,21 +79,15 @@ npm install
 
 # 3. Start local development server
 npm run dev
-
-# 4. Open in browser
-# http://localhost:3000 (or the port indicated in your terminal)
 ```
 
 ---
 
-## 🛠️ Tech Stack & Credits
+## Tech Stack & Open-Source Credits
 
-- **Framework:** React 19, TypeScript
+- **Core:** React 19, TypeScript
 - **Routing:** TanStack Router & Start
-- **Styling:** Tailwind CSS v4 with custom OKLCH color design system
+- **Styling:** Tailwind CSS v4, OKLCH Color Tokens
 - **Icons:** Lucide React
-- **Animation:** CSS keyframes & micro-interaction utilities with reduced-motion support
-- **Credits:**
-  - Avatars: Pravatar placeholders
-  - Event Imagery: Unsplash / Picsum
-  - Fonts: Poppins & Google Sans / system fonts
+- **Hosting:** Vercel Edge Network
+- **Credits:** Placeholder portraits via Pravatar, event photography via Unsplash/Picsum, typography via Google Fonts (Poppins / Google Sans).
